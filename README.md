@@ -1,8 +1,10 @@
-<h1 align="center">
-  <svg width="400" height="45">
-    <text x="50%" y="32" fill="#00FFCC" font-size="32" font-weight="bold" text-anchor="middle">Mohammed Hafiz Dewan</text>
-  </svg>
-</h1>
+<p align="center">
+  <img src="https://img.shields.io/badge/Mohammed%20Hafiz%20Dewan-00FFCC?style=for-the-badge&labelColor=black" alt="Mohammed Hafiz Dewan">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Aspiring%20Ethical%20Hacker%20%7C%20VAPT%20Learner%20%7C%20Cybersecurity%20Enthusiast-00BFFF?style=for-the-badge&labelColor=black" alt="Role">
+</p>
 
 <h3 align="center" style="color: #a9b7c6;">Aspiring Ethical Hacker | VAPT Learner | Cybersecurity Enthusiast</h3>
 
