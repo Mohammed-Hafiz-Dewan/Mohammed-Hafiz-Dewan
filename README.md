@@ -1,6 +1,6 @@
-# Mohammed Hafiz Dewan
+<h1 align="center">Mohammed Hafiz Dewan</h1>
 
-## **Aspiring Ethical Hacker | VAPT Learner | Cybersecurity Enthusiast**
+<p align="center"><b>Aspiring Ethical Hacker | VAPT Learner | Cybersecurity Enthusiast</b></p>
 
 ## $ cat profile.txt
 
