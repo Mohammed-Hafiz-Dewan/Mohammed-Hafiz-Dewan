@@ -1,4 +1,8 @@
-<h1 align="center" style="color: #00ffcc;">Mohammed Hafiz Dewan</h1>
+<h1 align="center">
+  <svg width="400" height="45">
+    <text x="50%" y="32" fill="#00FFCC" font-size="32" font-weight="bold" text-anchor="middle">Mohammed Hafiz Dewan</text>
+  </svg>
+</h1>
 
 <h3 align="center" style="color: #a9b7c6;">Aspiring Ethical Hacker | VAPT Learner | Cybersecurity Enthusiast</h3>
 
