@@ -1,6 +1,6 @@
-## Mohammed Hafiz Dewan
+# Mohammed Hafiz Dewan
 
-**Aspiring Ethical Hacker | VAPT Learner | Cybersecurity Enthusiast**
+## **Aspiring Ethical Hacker | VAPT Learner | Cybersecurity Enthusiast**
 
 ## $ cat profile.txt
 
