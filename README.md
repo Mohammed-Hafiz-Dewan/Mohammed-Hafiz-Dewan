@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/Cybersecurity%20Enthusiast-00FF88?style=for-the-badge" alt="Cybersecurity">
 </p>
 
-## $ cat profile.txt
+## <color>#ffa500$ cat profile.txt</color>
 
 ```text
 NAME        : Mohammed Hafiz Dewan
