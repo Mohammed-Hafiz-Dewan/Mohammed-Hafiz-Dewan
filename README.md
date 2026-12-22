@@ -1,9 +1,8 @@
+<h1 align="center">Mohammed Hafiz Dewan</h1>
 <p align="center">
-  <svg width="580" height="35">
-    <text x="50%" y="24" fill="#00E5FF" font-size="20" font-weight="bold" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
-      Aspiring Ethical Hacker | VAPT Learner | Cybersecurity Enthusiast
-    </text>
-  </svg>
+  <img src="https://img.shields.io/badge/Aspiring%20Ethical%20Hacker-00E5FF?style=for-the-badge&logoColor=black" alt="Ethical Hacker">
+  <img src="https://img.shields.io/badge/VAPT%20Learner-FF4C4C?style=for-the-badge" alt="VAPT">
+  <img src="https://img.shields.io/badge/Cybersecurity%20Enthusiast-00FF88?style=for-the-badge" alt="Cybersecurity">
 </p>
 
 ## $ cat profile.txt
