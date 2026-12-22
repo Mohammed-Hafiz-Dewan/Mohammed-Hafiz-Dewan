@@ -1,11 +1,7 @@
 <h1 align="center">Mohammed Hafiz Dewan</h1>
-<p align="center">
-  <img src="https://img.shields.io/badge/Aspiring%20Ethical%20Hacker-00E5FF?style=for-the-badge&logoColor=black" alt="Ethical Hacker">
-  <img src="https://img.shields.io/badge/VAPT%20Learner-FF4C4C?style=for-the-badge" alt="VAPT">
-  <img src="https://img.shields.io/badge/Cybersecurity%20Enthusiast-00FF88?style=for-the-badge" alt="Cybersecurity">
-</p>
+<p align="center"><b>Aspiring Ethical Hacker | VAPT Learner | Cybersecurity Enthusiast</b></p>
 
-## <color>#ffa500$ cat profile.txt</color>
+## $ cat profile.txt</color>
 
 ```text
 NAME        : Mohammed Hafiz Dewan
