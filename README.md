@@ -4,19 +4,21 @@
 
 ## $ cat profile.txt</color>
 
+```text
 
-**NAME        :** Mohammed Hafiz Dewan
-**ROLE        :** Aspiring Ethical Hacker
-**SECURITY    :** Offensive Security / Penetration Testing
-**LEARNING    :** Certified Ethical Hacking Course
-**TOOLS       :** Nmap, Burp Suite, Metasploit, Wireshark, Kali Linux
-**AUTOMATION  :** Python / Linux / Bash (Learning)
-**APPROACH    :** Learn → Practice → Document → Improve
+NAME        : Mohammed Hafiz Dewan
+ROLE        : Aspiring Ethical Hacker
+SECURITY    : Offensive Security / Penetration Testing
+LEARNING    : Certified Ethical Hacking Course
+TOOLS       : Nmap, Burp Suite, Metasploit, Wireshark, Kali Linux
+AUTOMATION  : Python / Linux / Bash (Learning)
+APPROACH    : Learn → Practice → Document → Improve
 
+```
 
-### I am an aspiring cybersecurity professional currently completing a Certified Ethical Hacking course. I build home labs, document my learning, and work on practical security projects in controlled environments.
+I am an aspiring cybersecurity professional currently completing a Certified Ethical Hacking course. I build home labs, document my learning, and work on practical security projects in controlled environments.
 
-### My work combines Linux, networking, and security fundamentals to understand how systems are compromised and how to defend them effectively.
+My work combines Linux, networking, and security fundamentals to understand how systems are compromised and how to defend them effectively.
 
 ## $ ./skills
 
