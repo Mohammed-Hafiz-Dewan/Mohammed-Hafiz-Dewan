@@ -1,8 +1,10 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/Mohammed%20Hafiz%20Dewan-00FFCC?style=for-the-badge&labelColor=black" alt="Name">
-</p>
+<h1 align="center">Mohammed Hafiz Dewan</h1>
 
-<h3 align="center" style="color: #a9b7c6;">Aspiring Ethical Hacker | VAPT Learner | Cybersecurity Enthusiast</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Aspiring%20VAPT%20Analyst-00BFFF?style=flat-square&logo=shield&logoColor=white" alt="Role">
+  <img src="https://img.shields.io/badge/Ethical%20Hacking%20Trainee-FF4C4C?style=flat-square" alt="Trainee">
+  <img src="https://img.shields.io/badge/Cybersecurity%20Enthusiast-00FFCC?style=flat-square&logoColor=black" alt="Cyber">
+</p>
 
 ## $ cat profile.txt
 
