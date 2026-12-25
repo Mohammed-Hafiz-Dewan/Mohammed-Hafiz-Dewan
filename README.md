@@ -1,14 +1,6 @@
 ![Profile Banner](screenshots/profile-banner.png)
 
 
-<svg width="300" height="35" xmlns="http://www.w3.org/2000/svg">
-  <text x="0" y="25" font-family="monospace" font-size="20" font-weight="bold">
-    <tspan fill="#8A79FF">$</tspan>
-    <tspan fill="#3CE06E"> cat profile.txt</tspan>
-  </text>
-</svg>
-
-
 ## $ cat profile.txt</color>
 
 ```text
