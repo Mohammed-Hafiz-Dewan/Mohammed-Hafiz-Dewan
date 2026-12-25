@@ -1,5 +1,7 @@
 ![Profile Banner](screenshots/profile-banner.png)
 
+<img src="https://img.shields.io/badge/$%20cat%20profile.txt-0d1117?style=for-the-badge&labelColor=8A79FF&color=3CE06E" alt="profile">
+
 
 ## $ cat profile.txt</color>
 
