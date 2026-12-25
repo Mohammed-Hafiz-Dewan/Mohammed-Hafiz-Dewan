@@ -1,8 +1,5 @@
 ![Profile Banner](screenshots/profile-banner.png)
 
-<h1 align="center">Mohammed Hafiz Dewan</h1>
-<h2 align="center">Aspiring Ethical Hacker | VAPT Learner | Cybersecurity Enthusiast</h2>
-
 
 ## $ cat profile.txt</color>
 
