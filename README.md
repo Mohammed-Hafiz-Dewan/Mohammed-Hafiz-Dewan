@@ -47,7 +47,3 @@ $ echo "Operating principle"
 > Document it.
 > Improve it.
 ```
-
-## $ ./connect
-- 🔗 LinkedIn: [আপনার লিংক]
-- 📧 Email: [আপনার ইমেইল]
